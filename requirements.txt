@@ -1,0 +1,12 @@
+langchain
+chromadb
+langchain-openai
+langchain-text-splitters
+langchain-community
+langchain-chroma
+streamlit
+python-dotenv
+pypdf
+sqlalchemy
+pymysql
+bcrypt
